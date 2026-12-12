@@ -1,5 +1,7 @@
 # Changelog
 
+Notes for 3.12 and every version after it are on the [Releases](../../releases) page, with each download.
+
 ## 3.08 (211) — 31 October 2026
 
 ## What's new
